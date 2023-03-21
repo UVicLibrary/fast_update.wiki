@@ -8,3 +8,9 @@ Hit the [FAST Changes webpage](http://fast.oclc.org/fastChanges/) and parse the 
 * [XlsxParser](https://github.com/UVicLibrary/fast_update/blob/main/app/models/fast_update/xlsx_parser.rb)
 * [DownloadXlsxFilesJob](https://github.com/UVicLibrary/fast_update/blob/main/app/jobs/fast_update/download_xlsx_files_job.rb)
 * [ParseChangesJob](https://github.com/UVicLibrary/fast_update/blob/main/app/jobs/fast_update/parse_changes_job.rb)
+
+## Step 2: Handle New Headings
+
+## Step 3: Handle Modified Headings
+
+## Step 4: Handle Split and Deprecated Headings
